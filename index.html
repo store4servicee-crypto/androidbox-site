@@ -1,37 +1,47 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <title>Vente Android Box</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Android Box Store</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>Android Box Store</h1>
-    <p>Transformez votre TV en Smart TV</p>
+<header class="header">
+  <h1>Android Box Store</h1>
+  <p>Transformez votre TV en Smart TV</p>
+  <a href="#produits" class="btn">Voir les produits</a>
 </header>
 
-<section class="products">
-    <div class="product">
-        <img src="https://via.placeholder.com/200" alt="Android Box">
-        <h2>Android Box X96</h2>
-        <p>4K • Wi-Fi • Android 11</p>
-        <span class="price">49,99 €</span>
-        <button onclick="addToCart('Android Box X96')">Ajouter au panier</button>
-    </div>
-
-    <div class="product">
-        <img src="https://via.placeholder.com/200" alt="Android Box">
-        <h2>Android Box MXQ Pro</h2>
-        <p>Full HD • Android 10</p>
-        <span class="price">39,99 €</span>
-        <button onclick="addToCart('MXQ Pro')">Ajouter au panier</button>
-    </div>
+<section id="produits" class="produits">
+  <div class="card">
+    <img src="androidbox.jpg" alt="Android Box 4K">
+    <h2>Android Box 4K Ultra HD</h2>
+    <ul>
+      <li>Android 12</li>
+      <li>4GB RAM / 64GB ROM</li>
+      <li>Netflix, YouTube, IPTV</li>
+      <li>Wi-Fi & Bluetooth</li>
+    </ul>
+    <p class="prix">49 000 FCFA</p>
+    <button onclick="commander()">Commander via WhatsApp</button>
+  </div>
 </section>
 
-<footer>
-    <p>© 2025 Android Box Store</p>
+<section class="avantages">
+  <h2>Pourquoi nous choisir ?</h2>
+  <div class="grid">
+    <div>🚚 Livraison rapide</div>
+    <div>✅ Produit original</div>
+    <div>🛡 Garantie 6 mois</div>
+    <div>📞 Support client</div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>Contact : WhatsApp +00 00 00 00</p>
+  <p>&copy; 2025 Android Box Store</p>
 </footer>
 
 <script src="script.js"></script>
